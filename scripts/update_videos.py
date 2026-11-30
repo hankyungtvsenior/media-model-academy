@@ -3,7 +3,7 @@
 - 롱폼(제목에 #shorts 없는 영상)만 '방송 영상' 페이지에 올립니다.
 - 이미 등록된 영상의 설명 문구는 그대로 유지합니다.
 """
-import json, re, sys, urllib.request, xml.etree.ElementTree as ET
+import json, re, sys, time, urllib.request, xml.etree.ElementTree as ET
 from pathlib import Path
 
 HANDLE = "한경시니어모델"
@@ -13,7 +13,15 @@ UA = {"User-Agent": "Mozilla/5.0"}
 
 
 def get(url):
-    return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30).read().decode("utf-8", "replace")
+    # 유튜브가 가끔 일시적으로 오류를 돌려주므로 3번까지 다시 시도합니다.
+    last = None
+    for n in range(3):
+        try:
+            return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30).read().decode("utf-8", "replace")
+        except Exception as e:
+            last = e
+            time.sleep(5 * (n + 1))
+    raise last
 
 
 def channel_id():
@@ -71,4 +79,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as e:  # 일시적 오류는 다음 실행(6시간 뒤)에 다시 시도하면 되므로 실패로 표시하지 않습니다.
+        print("이번에는 갱신하지 못했습니다:", repr(e))
