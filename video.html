@@ -235,6 +235,35 @@ footer{background:#f8f6f0;border-top:1px solid #ded8ca;padding:32px 0;color:#344
 .video-empty-icon{display:grid;place-items:center;width:72px;height:56px;background:#273a52;color:#fff;border-radius:15px;font-size:26px;margin-bottom:16px}
 .video-empty strong{font-size:22px;color:#273a52}.video-empty p{margin:8px 0 0}
 @media(max-width:700px){.video-grid{grid-template-columns:1fr;gap:18px}.video-info{padding:19px}}
+
+/* 2026-12-09: mobile header standardization only; desktop styles unchanged */
+@media (max-width: 700px) {
+  .topbar .nav { min-height: 66px; gap: 8px; }
+  .topbar .brand { min-width: 0; flex: 1 1 auto; gap: 8px; overflow: hidden; }
+  .topbar .brand-fallback { min-width: 0; flex: 1 1 auto; gap: 0; }
+  .topbar .brand-fallback > span:last-child,
+  .topbar .brand > span:not(.brand-fallback) { min-width: 0; }
+  .topbar .brand img.brand-mark,
+  .topbar .brand img.brand-logo,
+  .topbar .brand.has-logo img.brand-logo {
+    width: 32px !important; height: 32px !important;
+    min-width: 32px; max-width: 32px; min-height: 32px; max-height: 32px;
+    flex: 0 0 32px; object-fit: contain; border-radius: 50%;
+  }
+  .topbar .brand small { font-size: 8px; line-height: 1.2; letter-spacing: .035em; white-space: nowrap; }
+  .topbar .brand strong {
+    display:block; font-size: clamp(11px, 3.15vw, 13px) !important;
+    line-height: 1.35; letter-spacing: -.055em;
+    white-space: nowrap !important;
+  }
+  .topbar .mobile-nav-toggle { flex: 0 0 auto; font-size: 13px; padding: 9px 10px; white-space: nowrap; }
+}
+@media (max-width: 360px) {
+  .topbar .brand strong { font-size: 10.5px !important; }
+  .topbar .brand small { font-size: 7px; }
+  .topbar .mobile-nav-toggle { padding: 8px; font-size: 12px; }
+}
+
 </style>
 <script src="video-content.js"></script>
 <script src="content.js?v=20261030-seo"></script>
