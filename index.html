@@ -2028,8 +2028,55 @@ body { padding-top:48px; } /* Reserve the actual height of the fixed ARS bar. */
   #academy .bodycopy p { margin: 0 0 12px; }
   #academy .bodycopy p:last-child { margin-bottom: 0; }
 }
+
+/* 2026-12-10 layout polish */
+#home .renew-kicker{
+  display:inline-flex;
+  align-items:center;
+  margin:8px 0 14px;
+}
+#home .hero-actions{
+  margin-top:0;
+}
+@media (min-width:981px){
+  .hero{
+    border-bottom:0 !important;
+  }
+  .renew-strip{
+    margin-top:0;
+    position:relative;
+    z-index:3;
+    background:#203550;
+  }
+  .renew-stats{
+    position:relative;
+    top:0;
+  }
+}
+@media (max-width:980px){
+  #home .renew-kicker{
+    margin:6px 0 12px;
+  }
+  .renew-strip{
+    margin-top:0;
+    position:relative;
+    z-index:3;
+  }
+  .renew-stats{
+    position:relative;
+    top:0;
+  }
+}
+
 </style>
-<link rel="stylesheet" href="renewal.css?v=1"></head>
+<link rel="stylesheet" href="renewal.css?v=1">
+<style>
+/* Center the three information panels within the navy strip. */
+#home { border-bottom:0 !important; }
+.renew-strip { margin-top:0; padding:0 !important; }
+.renew-strip .renew-stats { top:auto; margin-top:0; margin-bottom:0; align-items:stretch; }
+.renew-strip .renew-stats > div { padding-top:28px; padding-bottom:28px; align-content:center; }
+</style></head>
 
 <body>
 
