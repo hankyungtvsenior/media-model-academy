@@ -62,7 +62,8 @@ const SITE_CONTENT = {
     { title: "SFMA 무료 회원가입", text: "사단법인 시니어패션모델협회(SFMA) 무료 회원가입 혜택을 제공합니다." },
     { title: "다양한 모델 활동 경험", text: "교육 과정 중 패션·모델 관련 다양한 활동을 경험할 수 있도록 지원합니다." },
     { title: "전문 아카데미 교육", text: "패션모델, 방송·미디어, 이미지 메이킹, 스피치 등 전문 교육 프로그램을 제공합니다." },
-    { title: "K시니어 ONE봉사단 우선가입", text: "한국경제TV × SFMA K시니어 ONE봉사단 우선가입 기회를 제공합니다." }
+    { title: "K시니어 ONE봉사단 우선가입", text: "한국경제TV × SFMA K시니어 ONE봉사단 우선가입 기회를 제공합니다." },
+    { title: "카메라 테스트 방송촬영", text: "카메라 테스트 방송촬영 기회를 제공합니다." }
   ],
 
 instructors: [
@@ -150,6 +151,7 @@ instructors: [
 
   application: {
     enabled: true,
+    deadline: "2027-01-14T00:00:00+09:00",
     title: "2기 교육생 모집 중",
     description: "신청 마감은 2027년 1월 13일(수) 23:59까지이며, 카메라 테스트 및 오리엔테이션은 1월 23일(토) 한국경제TV 스튜디오에서 진행됩니다.",
     privacyNote: "작성해 주신 내용은 오디션 심사 및 참가자 선발을 위해 활용됩니다.",
@@ -157,6 +159,7 @@ instructors: [
     applicationUrl: "https://form.naver.com/response/FJpWrrxkt9h"
   },
 
+  analytics: { measurementId: "" },
   contact: {
     wowtvPhone: "02-6676-0448",
     sfmaPhone: "010-4214-7787",
