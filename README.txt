@@ -1,3 +1,7 @@
-GitHub 저장소 최상위에 6개 파일을 업로드하세요. 기존 assets 폴더는 그대로 유지합니다.
-index.html / gallery.html / curriculum.html / faculty.html / content.js / gallery-content.js
-메인페이지에서 커리큘럼과 강사진 섹션을 제거하고 각각 별도 페이지로 이동했습니다.
+K-시니어 홈페이지 리뉴얼 테스트본
+
+기존 GitHub 저장소 전체를 별도 폴더에 복사한 뒤 이 ZIP의 파일을 최상위에 덮어쓰세요. 기존 assets, scripts, .github, CNAME 등은 삭제하지 마세요. index.html을 열어 확인합니다. 실제 운영 저장소에는 검토 후 반영하세요.
+
+기존 이미지와 영상 원본은 제공되지 않아 포함하지 않았습니다. 기존 assets 폴더가 있어야 표시됩니다. 신청 링크는 최신 index HTML의 네이버폼 주소를 content.js로 통일했습니다. 모집 정보는 content.js, 언론보도는 news-content.js, 사진은 gallery-content.js에서 수정합니다. 실제 모집 기간, 자격, 교육비는 임의로 입력하지 않았습니다.
+
+팝업은 content.js의 popup.enabled로 제어합니다. 기존 기능을 유지하되 모집 전용 페이지, 공통 메뉴, 모바일 빠른 메뉴, 현장 콘텐츠 및 교육 로드맵, 사이트맵을 추가했습니다. JS 문법과 내부 HTML 링크를 점검했으며 실제 브라우저 화면 및 폼 제출은 검증하지 않았습니다.
