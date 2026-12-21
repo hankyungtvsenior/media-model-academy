@@ -44,7 +44,7 @@ const GALLERY_ALBUMS = [
     title: "K-시니어 미디어 모델 아카데미 (1기)",
     date: "",
     description: "K-시니어 미디어 모델 아카데미 1기 교육 현장",
-    // 사진 파일은 assets/hero/ 에 올리고(예: academy1_24.jpg), 아래 목록 끝에 한 줄씩 추가하세요.
+    // 사진 파일은 assets/hero/ 에 올리고(예: academy1_27.jpg), 아래 목록 끝에 한 줄씩 추가하세요.
     photos: [
       "assets/hero/academy1_1.jpg",
       "assets/hero/academy1_2.jpg",
@@ -67,7 +67,10 @@ const GALLERY_ALBUMS = [
       "assets/hero/academy1_20.jpg",
       "assets/hero/academy1_21.jpg",
       "assets/hero/academy1_22.jpg",
-      "assets/hero/academy1_23.jpg"
+      "assets/hero/academy1_23.jpg",
+      "assets/hero/academy1_24.jpg",
+      "assets/hero/academy1_25.jpg",
+      "assets/hero/academy1_26.jpg"
     ]
   }
 ];
