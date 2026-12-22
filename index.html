@@ -2076,6 +2076,39 @@ body { padding-top:48px; } /* Reserve the actual height of the fixed ARS bar. */
 .renew-strip { margin-top:0; padding:0 !important; }
 .renew-strip .renew-stats { top:auto; margin-top:0; margin-bottom:0; align-items:stretch; }
 .renew-strip .renew-stats > div { padding-top:28px; padding-bottom:28px; align-content:center; }
+
+/* Main hero: prominent payment guide beneath the recruitment and curriculum links. */
+#home .hero-actions {
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  max-width: 100%;
+}
+#home .hero-actions .hero-payment {
+  grid-column: 1 / -1;
+  width: 100%;
+  min-height: 64px;
+  padding: 12px 24px;
+  background: #e4c99b;
+  color: #20334a;
+  border: 1px solid #ad894d;
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 1.4;
+  gap: 12px;
+}
+#home .hero-actions .hero-payment:hover,
+#home .hero-actions .hero-payment:focus-visible {
+  background: #d8b77c;
+  color: #20334a;
+}
+#home .hero-actions .hero-payment:focus-visible {
+  outline: 3px solid #20334a;
+  outline-offset: 3px;
+}
+@media (max-width: 620px) {
+  #home .hero-actions { grid-template-columns: minmax(0, 1fr); width: 100%; }
+  #home .hero-actions .hero-payment { min-height: 60px; font-size: 19px; }
+}
 </style><meta name="robots" content="index, follow, max-image-preview:large"></head>
 
 <body>
@@ -2168,6 +2201,8 @@ body { padding-top:48px; } /* Reserve the actual height of the fixed ARS bar. */
             href="curriculum.html"
             id="heroSecondary"
           ></a>
+ 
+          <a class="btn hero-payment" href="payment.html">수강료 결제 안내 <span aria-hidden="true">→</span></a>
 
         </div>
 
